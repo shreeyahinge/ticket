@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f6ff;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  color: #1d3557;
+}
+
+h2 {
+  color: #333;
+  margin-top: 30px;
+}
+
+.form-box {
+  background-color: white;
+  width: 400px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 10px gray;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 18px;
+  background-color: #1d3557;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 8px;
+}
+
+button:hover {
+  background-color: #457b9d;
+}
+
+.card {
+  background-color: white;
+  width: 350px;
+  margin: 15px auto;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 8px gray;
+}
+
+.card h3 {
+  color: #e63946;
+}
+
+@media screen and (max-width: 600px) {
+  .form-box,
+  .card {
+    width: 90%;
+  }
+}
